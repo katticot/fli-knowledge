@@ -2,7 +2,6 @@
 
 > `fli` is a CLI tool for searching flights using Google Flights data.
 > Package: [`flights`](https://github.com/punitarani/fli) (v0.9.0)
-> Binary: `/Users/keita/.local/bin/fli`
 
 ## Installation
 
